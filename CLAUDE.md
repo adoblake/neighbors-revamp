@@ -14,6 +14,7 @@
 - **Stack:** Custom site (decided 2026-11-30); keep Toast for online ordering only. Framework TBD.
 - **Brand kit:** `brand/` (logos, fonts, colour tokens, usage rules in `brand/README.md`). Fonts: Herchey Script (headlines), Herchey Serif (small-caps labels/buttons/prices), Montserrat (body). Official wordmark + N logo. Script never on buttons. Existing art: building line drawing, hot dog mascot, illustrated map.
 - **Layout direction:** leaning to the combined A+B+C layout (Storefront hero → "What you'll enjoy" photo mosaic → menu cards with photos → sticky-note week → map + mural photo → IG strip). Options compared (artifact: https://claude.ai/artifact/JZfgvg4Jf9iYCNiyhC5nv7). Inspiration: Nickel City (nickelcitybar.com).
+- **Client pitch:** owner-facing proposal from Phalinx (the studio doing the redesign): https://claude.ai/artifact/CHYrdNZkChSxtkmSfM19G2. Ask: approve the combined direction. Keep internal notes (trade-offs, photo rights) out of client-facing pages.
 
 ## Role & priorities
 Act as a senior product designer and UI engineer.
