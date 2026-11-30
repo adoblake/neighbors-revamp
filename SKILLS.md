@@ -25,6 +25,7 @@ A running reference of better and simpler ways to get things done. Claude adds t
 | "Grab photos from Google Maps" | Save the photos yourself and drop them in the chat | Google shows Claude only a limited, signed-out view, so a few seconds of your saving beats a failed scrape. |
 | Letting Claude guess fonts and logos | Hand over the brand kit (logo files + font files) as early as possible | Mockups built on stand-in fonts need a second pass; real assets make every review more accurate. |
 | Sending the client your working file | Make a separate client-facing pitch: their problem → the fix → one clear ask | Working pages hold trade-offs and caveats meant for you; a pitch leads with what they get and asks for one decision. |
+| Emailing photos back and forth | Put an upload box on the pitch page itself | Clients add photos where they see them used, and you collect them in one place. |
 | Building only the happy path | "Include empty, loading, and error states" | Real users hit these constantly; they're part of the flow. |
 
 ## 3. Commands worth knowing
@@ -53,6 +54,7 @@ A running reference of better and simpler ways to get things done. Claude adds t
 ---
 
 ## Changelog
+- **2026-11-30:** Added: let clients upload assets directly on the pitch.
 - **2026-11-30:** Added: separate internal reviews from client pitches.
 - **2026-11-30:** Added: share the brand kit early.
 - **2026-11-30:** Added: send photos directly instead of asking Claude to scrape Google.
