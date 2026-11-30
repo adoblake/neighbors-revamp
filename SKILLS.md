@@ -18,6 +18,8 @@ A running reference of better and simpler ways to get things done. Claude adds t
 | "Make the home screen" | "Show me 3 different layouts for the home screen, then we'll pick one" | Comparing structures early is cheaper than redoing a polished screen. |
 | "Make it look better" | "The feed feels cluttered, so improve hierarchy and spacing" | A specific problem gets a specific fix. |
 | Describing a screen in words | Paste a screenshot or Figma link | Claude can read images and Figma files directly. |
+| "Redesign my site" | "Audit the current site: what to keep (vibe) vs. what to fix (structure), then find references" | Splits brand feel from usability problems, so you don't throw out what's working. |
+| "Find sites I'd like" | "Find sites with *this specific trait* (e.g. illustrated building + clear hours)" | Specific traits beat a general vibe search; generic 'best bar sites' lists are mostly noise. |
 | Building only the happy path | "Include empty, loading, and error states" | Real users hit these constantly; they're part of the flow. |
 
 ## 3. Commands worth knowing
@@ -46,4 +48,5 @@ A running reference of better and simpler ways to get things done. Claude adds t
 ---
 
 ## Changelog
+- **2026-11-30:** Added audit-first redesign and trait-based inspiration search.
 - **2026-11-30:** Created list: setup, design prompting, commands, connected tools, habits.
