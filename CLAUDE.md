@@ -4,14 +4,16 @@
 > Fill in the `TODO` items as decisions are made; keep it short and current.
 
 ## Product
-- **What it is:** TODO: one sentence on what Neighbors does.
-- **Target audience:** TODO (e.g. residents, HOA admins, local businesses).
-- **Platform:** TODO: Web / iOS / Android (primary device: mobile or desktop?).
+- **What it is:** Marketing site for Neighbors, a neighborhood bar at 507 Simpson St, Greensboro NC (lower Fisher Park). "Smart drinks & dumb food", open til 2AM. Current site: neighborsgso.com (Toast Sites).
+- **Target audience:** locals and visitors deciding "should we go tonight?"; regulars checking what's on.
+- **Platform:** Web, mobile-first (most visits are phones).
 - **Core flows (build these end-to-end first):**
-  1. TODO
-  2. TODO
-  3. TODO
-- **Stack:** TODO (proposed: React + Supabase backend; Figma for screen design).
+  1. Are they open / when / where (hours, status, map)
+  2. What's on the menu (drinks + food, readable without ordering)
+  3. Order pickup → hands off to Toast online ordering
+- **Stack:** Custom site (decided 2026-11-30); keep Toast for online ordering only. Framework TBD.
+- **Brand:** blush pink, cocoa line art, chartreuse accent, script "N" logo. Script type for headlines only, never buttons. Existing art: building line drawing, hot dog mascot, illustrated map.
+- **Layout direction:** comparing options A Storefront / B Photo-first / C Bulletin board (artifact: https://claude.ai/artifact/JZfgvg4Jf9iYCNiyhC5nv7). Inspiration: Nickel City (nickelcitybar.com).
 
 ## Role & priorities
 Act as a senior product designer and UI engineer.
@@ -26,7 +28,8 @@ Prioritize **clarity, scannability, functional hierarchy, and complete user flow
 ## Component & layout standards
 - Build small, reusable components with clear props/variants; no one-off styling where a token or variant exists.
 - Responsive from mobile (≥320px) to desktop; avoid cramped density and visual clutter.
-- Use realistic copy and data (real-sounding neighbor names, street names, post lengths), not lorem ipsum.
+- Use realistic copy and data (real drink names, prices, hours), not lorem ipsum; mark sample content clearly.
+- Photos: only the bar's own (ask owner for originals / embed their Instagram). Never reuse customer photos from Google Maps.
 - Accessibility baseline: WCAG AA contrast, visible focus rings, keyboard navigable, labeled form fields, touch targets ≥44px.
 
 ## How to work
