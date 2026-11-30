@@ -23,6 +23,7 @@ A running reference of better and simpler ways to get things done. Claude adds t
 | "Use photos from Google/IG" | "Find the brand's own assets first" | Sites often hold unused art (here: a hot dog mascot and map). Customer photos on Google aren't yours to reuse. |
 | Mocking up only desktop | Ask for each option as desktop + phone side by side | The phone layout is a separate design decision, not a squished desktop. |
 | "Grab photos from Google Maps" | Save the photos yourself and drop them in the chat | Google shows Claude only a limited, signed-out view, so a few seconds of your saving beats a failed scrape. |
+| Letting Claude guess fonts and logos | Hand over the brand kit (logo files + font files) as early as possible | Mockups built on stand-in fonts need a second pass; real assets make every review more accurate. |
 | Building only the happy path | "Include empty, loading, and error states" | Real users hit these constantly; they're part of the flow. |
 
 ## 3. Commands worth knowing
@@ -51,6 +52,7 @@ A running reference of better and simpler ways to get things done. Claude adds t
 ---
 
 ## Changelog
+- **2026-11-30:** Added: share the brand kit early.
 - **2026-11-30:** Added: send photos directly instead of asking Claude to scrape Google.
 - **2026-11-30:** Added: dig for existing brand assets; always compare desktop + phone.
 - **2026-11-30:** Added audit-first redesign and trait-based inspiration search.

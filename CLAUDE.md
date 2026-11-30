@@ -12,7 +12,7 @@
   2. What's on the menu (drinks + food, readable without ordering)
   3. Order pickup → hands off to Toast online ordering
 - **Stack:** Custom site (decided 2026-11-30); keep Toast for online ordering only. Framework TBD.
-- **Brand:** blush pink, cocoa line art, chartreuse accent, script "N" logo. Script type for headlines only, never buttons. Existing art: building line drawing, hot dog mascot, illustrated map.
+- **Brand kit:** `brand/` (logos, fonts, colour tokens, usage rules in `brand/README.md`). Fonts: Herchey Script (headlines), Herchey Serif (small-caps labels/buttons/prices), Montserrat (body). Official wordmark + N logo. Script never on buttons. Existing art: building line drawing, hot dog mascot, illustrated map.
 - **Layout direction:** leaning to the combined A+B+C layout (Storefront hero → "What you'll enjoy" photo mosaic → menu cards with photos → sticky-note week → map + mural photo → IG strip). Options compared (artifact: https://claude.ai/artifact/JZfgvg4Jf9iYCNiyhC5nv7). Inspiration: Nickel City (nickelcitybar.com).
 
 ## Role & priorities
@@ -21,7 +21,7 @@ Prioritize **clarity, scannability, functional hierarchy, and complete user flow
 
 ## Design system & tokens
 - **Spacing:** 4px base scale (4, 8, 12, 16, 24, 32, 48, 64). Generous whitespace; group related items tightly, separate groups clearly.
-- **Typography:** defined scale: display, heading, body, caption/meta. High contrast; body line length ~45–75 characters.
+- **Typography:** defined scale: display, heading, body, caption/meta. High contrast; body line length ~45–75 characters. Brand fonts are single-weight: set `font-synthesis:none`, never fake bold. Confirm Herchey webfont license before launch.
 - **Color:** neutral surfaces dominate. Accent color is reserved for primary actions, active states, and key status signals. Define colors as tokens and support light and dark themes.
 - **States:** every interactive element accounts for default, hover, active, focus, loading, empty, and error.
 
