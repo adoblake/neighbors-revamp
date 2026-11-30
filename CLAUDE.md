@@ -13,7 +13,7 @@
   3. Order pickup → hands off to Toast online ordering
 - **Stack:** Custom site (decided 2026-11-30); keep Toast for online ordering only. Framework TBD.
 - **Brand:** blush pink, cocoa line art, chartreuse accent, script "N" logo. Script type for headlines only, never buttons. Existing art: building line drawing, hot dog mascot, illustrated map.
-- **Layout direction:** comparing options A Storefront / B Photo-first / C Bulletin board (artifact: https://claude.ai/artifact/JZfgvg4Jf9iYCNiyhC5nv7). Inspiration: Nickel City (nickelcitybar.com).
+- **Layout direction:** leaning to the combined A+B+C layout (Storefront hero → "What you'll enjoy" photo mosaic → menu cards with photos → sticky-note week → map + mural photo → IG strip). Options compared (artifact: https://claude.ai/artifact/JZfgvg4Jf9iYCNiyhC5nv7). Inspiration: Nickel City (nickelcitybar.com).
 
 ## Role & priorities
 Act as a senior product designer and UI engineer.
@@ -29,7 +29,7 @@ Prioritize **clarity, scannability, functional hierarchy, and complete user flow
 - Build small, reusable components with clear props/variants; no one-off styling where a token or variant exists.
 - Responsive from mobile (≥320px) to desktop; avoid cramped density and visual clutter.
 - Use realistic copy and data (real drink names, prices, hours), not lorem ipsum; mark sample content clearly.
-- Photos: only the bar's own (ask owner for originals / embed their Instagram). Never reuse customer photos from Google Maps.
+- Photos: user approved using Google listing photos (2026-11-30). Before launch, confirm each customer-uploaded photo with its owner; owner uploads and the bar's IG are fine. Real-world detail: the building is pink with a big "Neighbors" script mural; 4.7 rating on Google.
 - Accessibility baseline: WCAG AA contrast, visible focus rings, keyboard navigable, labeled form fields, touch targets ≥44px.
 
 ## How to work
